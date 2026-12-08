@@ -1,18 +1,8 @@
-import axios from 'axios';
-import React, {useState,useEffect} from 'react'
-import { Link } from 'react-router-dom'
-
+import React from 'react'
+import { data, Link } from 'react-router-dom'
+import CountData from './CountData'
 export default function HeaderApp() {
-  const[data,setData]=useState([]);
- useEffect(() => {
-  axios.get(`http://localhost:5173/add-task`)
-    .then((response) => {
-      setData(response.data);
-    })
-    .catch((error) => {
-      console.log(error);
-    });
-}, []);
+ 
   return (
 <nav
   className="navbar navbar-expand-lg shadow-sm py-2 px-3"
@@ -65,7 +55,9 @@ export default function HeaderApp() {
         </li>
         <li className="nav-item">
           <Link to="/manage-task" className="nav-link text-white fw-medium">
-            Total Task <span className="badge bg-danger rounded-circle p-1">{data.length}</span>
+            Total Task <span className="badge bg-danger rounded-circle p-1"> 
+            <CountData  />
+            </span>
           </Link>
         </li>
       </ul>

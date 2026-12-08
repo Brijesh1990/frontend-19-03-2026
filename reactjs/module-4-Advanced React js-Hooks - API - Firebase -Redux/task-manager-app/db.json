@@ -1,5 +1,4 @@
 {
-  
   "tasks": [
     {
       "title": "delimitation bill passed",
@@ -63,6 +62,33 @@
       "taskStatus": "Pending",
       "taskDescription": "abcd",
       "id": "sOuhjVqaHTo"
+    },
+    {
+      "title": "kumar sanu songs",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2026-12-31",
+      "taskStatus": "Pending",
+      "taskDescription": "good",
+      "id": "k3mHasMFD0M"
+    },
+    {
+      "title": "create a case based loundary management system just like loundry wale",
+      "taskCategory": "Personal",
+      "taskPriority": "Low",
+      "dueDate": "2026-12-31",
+      "taskStatus": "Pending",
+      "taskDescription": "create using python + rest api + upload on python anywhere",
+      "id": "9ncpc_VaDRE"
+    },
+    {
+      "title": "create a case base atm withdrwal systems",
+      "taskCategory": "Urgent",
+      "taskPriority": "High",
+      "dueDate": "2026-12-10",
+      "taskStatus": "In Progress",
+      "taskDescription": "done argent based",
+      "id": "urY7JF_ucJE"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
