@@ -1,4 +1,4 @@
-import React, {useRef, useState} from 'react'
+import React, {useRef, useState, useEffect} from 'react'
 import HeaderApp from './HeaderApp'
 import FooterApp from './FooterApp'
 import axios from 'axios';
@@ -12,6 +12,7 @@ const title=useRef("");
 const taskCategory=useRef("");
 const taskPriority=useRef("");
 const dueDate=useRef("");
+const taskAssign=useRef("");
 const taskStatus=useRef("");
 const taskDescription=useRef("");
 // create a formHandling function for add data
@@ -22,6 +23,7 @@ title:title.current.value,
 taskCategory:taskCategory.current.value,
 taskPriority:taskPriority.current.value,
 dueDate:dueDate.current.value,
+taskAssign:taskAssign.current.value,
 taskStatus:taskStatus.current.value,
 taskDescription:taskDescription.current.value 
 } 
@@ -50,9 +52,17 @@ transition: Bounce,
 
 })
 e.target.reset();
-
-
 } 
+
+  // fetch employee
+  useEffect(()=>{
+    // fetch data via axios 
+    axios.get(`http://localhost:8000/add-employee`).then((resposnse)=>{
+      setData(resposnse.data);
+    })
+
+  },[]);
+
 return (
 <> 
 <HeaderApp />
@@ -136,6 +146,29 @@ Priority
 </select>
 </div>
 </div>
+
+
+
+<div className="col-sm-12">
+<label htmlFor="taskAssign" className="form-label fw-semibold text-dark">-
+Assign To-
+</label>
+<select className="form-select" ref={taskAssign} id="taskCategory" defaultValue="Work">
+
+<option value="">-
+Assign To-</option>
+{data && data.map((items)=>{
+ return(
+    <>
+    
+      <option value={items.empname}>{items.empname}</option>
+
+    </>
+ )
+})}
+</select>
+</div>
+
 
 {/* Due Date & Status Row */}
 <div className="row g-3 mb-3">

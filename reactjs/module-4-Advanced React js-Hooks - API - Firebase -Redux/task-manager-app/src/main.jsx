@@ -14,6 +14,7 @@ import UpdateTask from './UpdateTask'
 import AdminLogin from './admin/AdminLogin'
 import AdminLayout from './AdminLayout'
 import AdminManageTask from './admin/AdminManageTask'
+import AddEmployee from './admin/AddEmployee'
 
 import './assets/admin/style.css'
 createRoot(document.getElementById('root')).render(
@@ -27,6 +28,8 @@ createRoot(document.getElementById('root')).render(
          <Route path="/admin-login" element={<AdminLogin />} />
           <Route path="/admin-login/dashboard" element={<AdminLayout />} />
           <Route path="/admin-login/admin-managetask" element={<AdminManageTask />} />
+          <Route path="/admin-login/addemployee" element={<AddEmployee />} />
+          
      </Routes> 
     </Router>
 

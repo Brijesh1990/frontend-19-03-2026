@@ -15,6 +15,9 @@ export default function SidebarApp() {
     <Link to="/admin-login/dashboard" className="nav-link active">
       <i className="bi bi-grid-1x2" /> Dashboard
     </Link>
+      <Link to="/admin-login/addemployee" className="nav-link" href="tasks.html">
+      <i className="bi bi-list-check" /> Add Employee
+    </Link>
     <Link to="/admin-login/admin-managetask" className="nav-link" href="tasks.html">
       <i className="bi bi-list-check" /> Manage Tasks
       <span className="nav-count bg-danger" id="taskNavCount">

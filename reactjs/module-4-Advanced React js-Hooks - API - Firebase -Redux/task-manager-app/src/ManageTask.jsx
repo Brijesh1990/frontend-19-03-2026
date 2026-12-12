@@ -96,6 +96,7 @@ style={{ maxHeight: 380, objectFit: "cover" }}
           </div>
           <h6 className="fw-bold text-dark mb-1">{item.title}</h6>
           <small className="text-secondary">Category: {item.taskCategory}</small>
+           <h6 className="fw-bold text-dark mb-1">Assign To :{item.taskAssign}</h6>
         </div>
 
         <div className="d-flex gap-2">

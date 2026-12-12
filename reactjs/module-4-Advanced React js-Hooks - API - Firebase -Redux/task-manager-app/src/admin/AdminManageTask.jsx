@@ -83,6 +83,7 @@ Showing tasks
 <thead>
 <tr>
 <th>Task Title</th>
+<th>AssignTo</th>
 <th>Priority</th>
 <th>Task Status</th>
 <th>Due Date</th>
@@ -96,6 +97,7 @@ return(
 <>
 <tr>
 <td>{items.title}</td> 
+<td>{items.taskAssign}</td> 
 <td>{items.taskPriority}</td>
 <td>{items.taskStatus}</td>
 <td>{items.dueDate}</td>
