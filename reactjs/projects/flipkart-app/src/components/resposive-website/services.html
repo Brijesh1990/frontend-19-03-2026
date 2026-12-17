@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Flipkart App</title>
+    <!-- bootstrap stylesheet CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- AOS animation stylesheet CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- js bootstrap CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- header section -->
+    <header id="top" class="site-header">
+        <!-- top announcement & support strip -->
+        <div class="top-utility-bar text-white py-2">
+            <div class="container">
+                <div class="row align-items-center g-2">
+                    <div class="col-12 col-md-6 text-center text-md-start">
+                        <a href="tel:+919876543210" class="me-3"><span
+                                class="bi bi-telephone-fill text-warning me-1"></span> +91
+                            98765 43210</a>
+                        <a href="mailto:support@flipkartapp.com" class="d-inline-block"><span
+                                class="bi bi-envelope-fill text-warning me-1"></span> support@flipkartapp.com</a>
+                    </div>
+                    <div class="col-12 col-md-6 text-center text-md-end">
+                        <span class="badge bg-warning text-dark fw-bold me-2">75% OFF SALE</span>
+                        <span class="text-white-50"><span class="bi bi-truck text-info me-1"></span> Free Delivery on
+                            Orders Above
+                            Rs. 999</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- main responsive header with brand, search bar & quick actions -->
+        <div class="main-header py-3 border-bottom shadow-sm" data-aos="fade-down" data-aos-duration="700">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <!-- header brand & tagline -->
+                    <div class="col-12 col-lg-3 text-center text-lg-start">
+                        <a href="index.html" class="text-decoration-none d-inline-flex align-items-center gap-2">
+                            <span class="header-brand-icon text-warning shadow-sm">
+                                <span class="bi bi-bag-heart-fill"></span>
+                            </span>
+                            <span class="text-start">
+                                <span class="d-block fs-4 fw-bold text-primary lh-1"><span
+                                        class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p</span>
+                                <small class="text-muted fw-bold">Explore <span class="text-warning">Plus</span> <span
+                                        class="bi bi-stars text-warning"></span></small>
+                            </span>
+                        </a>
+                    </div>
+
+                    <!-- responsive search bar -->
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="header-search-form" role="search" onsubmit="return false;">
+                            <div class="input-group header-search-group">
+                                <input type="search" class="form-control border-0 ps-4 py-2"
+                                    placeholder="Search for Mens shoes, sneakers, brands and more..."
+                                    aria-label="Search products">
+                                <button class="btn btn-primary px-3 px-sm-4 fw-bold" type="submit">
+                                    <span class="bi bi-search me-sm-1"></span><span
+                                        class="d-none d-sm-inline">Search</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- header quick action buttons -->
+                    <div class="col-12 col-md-4 col-lg-3">
+                        <div class="d-flex justify-content-center justify-content-md-end align-items-center gap-3">
+                            <a href="index.html#products"
+                                class="btn btn-outline-primary btn-sm rounded-pill px-3 py-2 fw-bold position-relative header-action-btn">
+                                <span class="bi bi-heart-fill text-danger me-1"></span>Wishlist
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                            </a>
+                            <a href="index.html#products"
+                                class="btn btn-warning btn-sm rounded-pill px-3 py-2 fw-bold text-dark position-relative header-action-btn">
+                                <span class="bi bi-cart-fill me-1"></span>Cart
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark text-white">2</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- navigation with dropdown -->
+    <nav class="nav navbar navbar-expand-lg navbar-dark bg-primary top-0 sticky-top shadow-sm custom-navbar">
+        <div class="container">
+            <!-- logo -->
+            <a href="index.html" class="navbar-brand navbar-brand-pill fs-3 fw-bold text-primary shadow-sm"><span
+                    class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p</a>
+            <!-- responsive hamburger toggler -->
+            <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- create a navbar links -->
+            <div class="collapse navbar-collapse mt-2 mt-lg-0" id="mainNavbar">
+                <ul class="navbar-links navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><span class="bi bi-house me-1"></span>
+                            Home</a>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">about</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">services</a></li>
+                    <li class="nav-item"><a href="feedback.html" class="nav-link">feedback</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                            aria-expanded="false">Account <span class="bi bi-person"></span></a>
+                        <ul class="dropdown-menu dropdown-menu-end bg-primary shadow-lg">
+                            <li><a class="dropdown-item" href="register.html">SingUp ! <span
+                                        class="bi bi-person ms-1"></span></a>
+                            </li>
+                            <li><a class="dropdown-item" href="login.html">Sign In! <span
+                                        class="bi bi-person ms-1"></span></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- services hero banner -->
+    <section class="page-hero text-white py-5" data-aos="fade-up" data-aos-duration="700">
+        <div class="container position-relative">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-8">
+                    <span class="badge page-hero-badge rounded-pill px-3 py-2 mb-3">
+                        <span class="bi bi-stars text-warning me-1"></span> CUSTOMER FIRST SERVICES
+                    </span>
+                    <h1 class="display-5 fw-bold mb-3">Services Designed for Seamless Shopping</h1>
+                    <p class="lead text-white-50 mb-3">
+                        Every order on Flipkart App is backed by ultra-fast delivery, instant size replacements,
+                        flexible payment options, and round-the-clock support.
+                    </p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-warning text-decoration-none fw-bold">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">Services</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="col-12 col-lg-4 text-lg-end">
+                    <a href="feedback.html" class="btn btn-warning btn-lg rounded-pill fw-bold text-dark px-4 shadow-sm">
+                        Share Feedback <span class="bi bi-chat-heart ms-1"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- core services grid -->
+    <section class="page-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="badge bg-primary rounded-pill px-3 py-2 mb-2">WHAT WE OFFER</span>
+                <h2 class="fw-bold section-title">Our Core Shopping Services</h2>
+                <hr class="mx-auto section-divider">
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-truck"></span></div>
+                        <h4 class="fw-bold mb-2">Express Pan-India Delivery</h4>
+                        <p class="text-muted mb-3">
+                            Enjoy priority doorstep dispatch with free shipping on orders above Rs. 999 and real-time
+                            SMS &amp; email tracking updates.
+                        </p>
+                        <span class="badge bg-light text-primary border">2 - 4 Business Days</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-arrow-repeat"></span></div>
+                        <h4 class="fw-bold mb-2">7-Day Easy Returns &amp; Exchange</h4>
+                        <p class="text-muted mb-3">
+                            Wrong shoe size or changed your mind? Schedule a zero-hassle doorstep pickup and receive an
+                            instant replacement or refund.
+                        </p>
+                        <span class="badge bg-light text-primary border">Free Size Swap</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-shield-check"></span></div>
+                        <h4 class="fw-bold mb-2">100% Authentic Warranty</h4>
+                        <p class="text-muted mb-3">
+                            All men's shoes, sneakers, and accessories are sourced directly from authorized brands with
+                            full manufacturer warranty coverage.
+                        </p>
+                        <span class="badge bg-light text-primary border">Verified Quality</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-credit-card-2-front-fill"></span></div>
+                        <h4 class="fw-bold mb-2">Secure Payments &amp; EMI</h4>
+                        <p class="text-muted mb-3">
+                            Pay securely using UPI, Debit/Credit Cards, NetBanking, No-Cost EMI plans, or Cash on
+                            Delivery (COD) at your doorstep.
+                        </p>
+                        <span class="badge bg-light text-primary border">256-Bit SSL Safe</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-headset"></span></div>
+                        <h4 class="fw-bold mb-2">24/7 Priority Helpdesk</h4>
+                        <p class="text-muted mb-3">
+                            Reach our friendly support team anytime via phone or email for quick guidance on sizing,
+                            orders, and refund statuses.
+                        </p>
+                        <span class="badge bg-light text-primary border">+91 98765 43210</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card bg-white p-4 h-100 shadow-sm">
+                        <div class="icon-circle mb-3"><span class="bi bi-gift-fill"></span></div>
+                        <h4 class="fw-bold mb-2">Gift Packing &amp; Bulk Deals</h4>
+                        <p class="text-muted mb-3">
+                            Sending footwear as a gift or ordering for an event? Get festive gift wrapping and exclusive
+                            bulk purchase discounts.
+                        </p>
+                        <span class="badge bg-light text-primary border">Up to 75% Off</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- how ordering works -->
+    <section class="page-section py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold section-title">How Our Order Process Works</h2>
+                <hr class="mx-auto section-divider">
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-3 h-100">
+                        <div class="step-badge mx-auto mb-3">1</div>
+                        <h5 class="fw-bold">Choose Your Style</h5>
+                        <p class="text-muted small mb-0">Browse our curated men's footwear collection with up to 75% discounts.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-3 h-100">
+                        <div class="step-badge mx-auto mb-3">2</div>
+                        <h5 class="fw-bold">Quick Checkout</h5>
+                        <p class="text-muted small mb-0">Select your size, enter delivery address, and choose UPI, Card, or COD.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-3 h-100">
+                        <div class="step-badge mx-auto mb-3">3</div>
+                        <h5 class="fw-bold">Quality Inspection</h5>
+                        <p class="text-muted small mb-0">Our warehouse team verifies stitching, finish, and packaging before dispatch.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="p-3 h-100">
+                        <div class="step-badge mx-auto mb-3">4</div>
+                        <h5 class="fw-bold">Express Delivery</h5>
+                        <p class="text-muted small mb-0">Track your package live until it arrives safely right at your doorstep.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ accordion section -->
+    <section class="page-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-9" data-aos="fade-up">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold section-title">Frequently Asked Questions</h2>
+                        <hr class="mx-auto section-divider">
+                    </div>
+                    <div class="accordion shadow-sm rounded-card overflow-hidden" id="servicesFaq">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqOne">
+                                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    How fast is Flipkart App delivery and is it free?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="faqOne"
+                                data-bs-parent="#servicesFaq">
+                                <div class="accordion-body text-muted">
+                                    Orders are dispatched within 24 hours and delivered across metro cities in 2-4 business
+                                    days. Delivery is completely free on all orders above Rs. 999.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqTwo">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Can I exchange shoes if the size doesn't fit?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="faqTwo"
+                                data-bs-parent="#servicesFaq">
+                                <div class="accordion-body text-muted">
+                                    Yes! Every footwear order includes a 7-day easy size exchange and return policy with
+                                    free doorstep pickup.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqThree">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Is Cash on Delivery (COD) available on sale items?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="faqThree"
+                                data-bs-parent="#servicesFaq">
+                                <div class="accordion-body text-muted">
+                                    Yes, Cash on Delivery (COD) as well as UPI, Debit/Credit cards, and NetBanking are
+                                    available even during our 75% mega discount offers.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="footer" class="footer-section bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4 pb-4 footer-divider">
+                <!-- Brand & About Info -->
+                <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <a href="index.html"
+                        class="d-inline-block text-decoration-none bg-white rounded-pill px-3 py-1 fs-4 fw-bold text-primary shadow-sm mb-3">
+                        <span class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p
+                    </a>
+                    <p class="small text-white-50 lh-lg mb-3">
+                        Your one-stop e-commerce destination for trendy men's footwear, stylish sneakers, and lifestyle
+                        deals with
+                        up to 75% off, express delivery, and 100% genuine products.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-btn" aria-label="Facebook"><span
+                                class="bi bi-facebook"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="Instagram"><span
+                                class="bi bi-instagram"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="Twitter"><span
+                                class="bi bi-twitter-x"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="YouTube"><span
+                                class="bi bi-youtube"></span></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+                    <h6 class="footer-heading text-uppercase">Quick Links</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="index.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Home</a></li>
+                        <li><a href="about.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>About Us</a>
+                        </li>
+                        <li><a href="services.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Services</a>
+                        </li>
+                        <li><a href="index.html#products" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Mens
+                                Shoes</a></li>
+                        <li><a href="feedback.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Feedback</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Customer Care & Policy -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="300">
+                    <h6 class="footer-heading text-uppercase">Customer Care</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Track
+                                Order</a></li>
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>7-Day
+                                Returns</a>
+                        </li>
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Shipping
+                                Info</a>
+                        </li>
+                        <li><a href="register.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Create
+                                Account</a></li>
+                        <li><a href="login.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Sign
+                                In</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Registered Office & Contact Info -->
+                <div class="col-12 col-md-6 col-lg-2" data-aos="fade-up" data-aos-delay="350">
+                    <h6 class="footer-heading text-uppercase">Contact Info</h6>
+                    <ul class="list-unstyled small text-white-50 mb-0">
+                        <li class="mb-2 d-flex align-items-start gap-2">
+                            <span class="bi bi-geo-alt-fill text-warning mt-1"></span>
+                            <span>Flipkart App Towers, Outer Ring Road, Bengaluru 560103, India</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center gap-2">
+                            <span class="bi bi-telephone-fill text-warning"></span>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center gap-2">
+                            <span class="bi bi-envelope-fill text-warning"></span>
+                            <span>support@flipkartapp.com</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <span class="bi bi-clock-fill text-warning"></span>
+                            <span>Mon - Sat: 9 AM - 8 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Payments -->
+                <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <h6 class="footer-heading text-uppercase">Newsletter</h6>
+                    <p class="small text-white-50 mb-2">Subscribe for exclusive 75% sale alerts &amp; new footwear
+                        arrivals.</p>
+                    <form class="mb-3" onsubmit="return false;">
+                        <div class="input-group input-group-sm">
+                            <input type="email" class="form-control border-0" placeholder="Enter your email"
+                                aria-label="Email address">
+                            <button class="btn btn-warning fw-bold text-dark" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                    <div class="small fw-bold mb-2 text-warning"><span class="bi bi-shield-check me-1"></span>100%
+                        Secure Payments
+                    </div>
+                    <div class="d-flex flex-wrap gap-1">
+                        <span class="payment-badge"><span class="bi bi-credit-card me-1"></span>VISA / Card</span>
+                        <span class="payment-badge"><span class="bi bi-phone me-1"></span>UPI</span>
+                        <span class="payment-badge"><span class="bi bi-cash-coin me-1"></span>COD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom copyright bar -->
+            <div class="row align-items-center pt-3 g-2">
+                <div class="col-12 col-md-7 text-center text-md-start small text-white-50">
+                    &copy; 2026 <strong class="text-white">Flipkart App</strong>. All Rights Reserved. | Crafted
+                    Responsively with
+                    Bootstrap 5.1.3 &amp; AOS.
+                </div>
+                <div class="col-12 col-md-5 text-center text-md-end">
+                    <a href="#top" class="btn btn-sm btn-light rounded-pill text-primary fw-bold px-3 shadow-sm">
+                        <span class="bi bi-arrow-up-circle-fill me-1"></span>Back to Top
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS animation JS CDN & initialization -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 60
+        });
+    </script>
+
+</body>
+
+</html>

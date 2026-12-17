@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback - Flipkart App</title>
+    <!-- bootstrap stylesheet CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- AOS animation stylesheet CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- js bootstrap CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- header section -->
+    <header id="top" class="site-header">
+        <!-- top announcement & support strip -->
+        <div class="top-utility-bar text-white py-2">
+            <div class="container">
+                <div class="row align-items-center g-2">
+                    <div class="col-12 col-md-6 text-center text-md-start">
+                        <a href="tel:+919876543210" class="me-3"><span
+                                class="bi bi-telephone-fill text-warning me-1"></span> +91
+                            98765 43210</a>
+                        <a href="mailto:support@flipkartapp.com" class="d-inline-block"><span
+                                class="bi bi-envelope-fill text-warning me-1"></span> support@flipkartapp.com</a>
+                    </div>
+                    <div class="col-12 col-md-6 text-center text-md-end">
+                        <span class="badge bg-warning text-dark fw-bold me-2">75% OFF SALE</span>
+                        <span class="text-white-50"><span class="bi bi-truck text-info me-1"></span> Free Delivery on
+                            Orders Above
+                            Rs. 999</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- main responsive header with brand, search bar & quick actions -->
+        <div class="main-header py-3 border-bottom shadow-sm" data-aos="fade-down" data-aos-duration="700">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <!-- header brand & tagline -->
+                    <div class="col-12 col-lg-3 text-center text-lg-start">
+                        <a href="index.html" class="text-decoration-none d-inline-flex align-items-center gap-2">
+                            <span class="header-brand-icon text-warning shadow-sm">
+                                <span class="bi bi-bag-heart-fill"></span>
+                            </span>
+                            <span class="text-start">
+                                <span class="d-block fs-4 fw-bold text-primary lh-1"><span
+                                        class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p</span>
+                                <small class="text-muted fw-bold">Explore <span class="text-warning">Plus</span> <span
+                                        class="bi bi-stars text-warning"></span></small>
+                            </span>
+                        </a>
+                    </div>
+
+                    <!-- responsive search bar -->
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="header-search-form" role="search" onsubmit="return false;">
+                            <div class="input-group header-search-group">
+                                <input type="search" class="form-control border-0 ps-4 py-2"
+                                    placeholder="Search for Mens shoes, sneakers, brands and more..."
+                                    aria-label="Search products">
+                                <button class="btn btn-primary px-3 px-sm-4 fw-bold" type="submit">
+                                    <span class="bi bi-search me-sm-1"></span><span
+                                        class="d-none d-sm-inline">Search</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- header quick action buttons -->
+                    <div class="col-12 col-md-4 col-lg-3">
+                        <div class="d-flex justify-content-center justify-content-md-end align-items-center gap-3">
+                            <a href="index.html#products"
+                                class="btn btn-outline-primary btn-sm rounded-pill px-3 py-2 fw-bold position-relative header-action-btn">
+                                <span class="bi bi-heart-fill text-danger me-1"></span>Wishlist
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                            </a>
+                            <a href="index.html#products"
+                                class="btn btn-warning btn-sm rounded-pill px-3 py-2 fw-bold text-dark position-relative header-action-btn">
+                                <span class="bi bi-cart-fill me-1"></span>Cart
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark text-white">2</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- navigation with dropdown -->
+    <nav class="nav navbar navbar-expand-lg navbar-dark bg-primary top-0 sticky-top shadow-sm custom-navbar">
+        <div class="container">
+            <!-- logo -->
+            <a href="index.html" class="navbar-brand navbar-brand-pill fs-3 fw-bold text-primary shadow-sm"><span
+                    class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p</a>
+            <!-- responsive hamburger toggler -->
+            <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- create a navbar links -->
+            <div class="collapse navbar-collapse mt-2 mt-lg-0" id="mainNavbar">
+                <ul class="navbar-links navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><span class="bi bi-house me-1"></span>
+                            Home</a>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">about</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">services</a></li>
+                    <li class="nav-item"><a href="feedback.html" class="nav-link active">feedback</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                            aria-expanded="false">Account <span class="bi bi-person"></span></a>
+                        <ul class="dropdown-menu dropdown-menu-end bg-primary shadow-lg">
+                            <li><a class="dropdown-item" href="register.html">SingUp ! <span
+                                        class="bi bi-person ms-1"></span></a>
+                            </li>
+                            <li><a class="dropdown-item" href="login.html">Sign In! <span
+                                        class="bi bi-person ms-1"></span></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- feedback hero banner -->
+    <section class="page-hero text-white py-5" data-aos="fade-up" data-aos-duration="700">
+        <div class="container position-relative">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-8">
+                    <span class="badge page-hero-badge rounded-pill px-3 py-2 mb-3">
+                        <span class="bi bi-chat-square-heart-fill text-warning me-1"></span> WE VALUE YOUR OPINION
+                    </span>
+                    <h1 class="display-5 fw-bold mb-3">Customer Feedback &amp; Reviews</h1>
+                    <p class="lead text-white-50 mb-3">
+                        Tell us about your recent footwear order, delivery speed, or shopping experience on Flipkart
+                        App so we can serve you even better.
+                    </p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-warning text-decoration-none fw-bold">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">Feedback</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="col-12 col-lg-4 text-lg-end">
+                    <div class="bg-white text-dark rounded-card p-3 d-inline-block text-start shadow">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="fs-2 fw-bold text-primary">4.8</span>
+                            <div>
+                                <div class="text-warning small">
+                                    <span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-half"></span>
+                                </div>
+                                <small class="text-muted fw-bold">Based on 12,480+ reviews</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- create a feedback form here -->
+    <section class="page-section py-5">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <!-- Left Column: Ratings Summary & Recent Testimonials -->
+                <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-duration="700">
+                    <div class="card border-0 shadow-sm rounded-card p-4 mb-4">
+                        <h4 class="fw-bold mb-3">Overall Customer Rating</h4>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="display-4 fw-bold text-primary lh-1">4.8</div>
+                            <div>
+                                <div class="text-warning fs-5 mb-1">
+                                    <span class="bi bi-star-fill"></span>
+                                    <span class="bi bi-star-fill"></span>
+                                    <span class="bi bi-star-fill"></span>
+                                    <span class="bi bi-star-fill"></span>
+                                    <span class="bi bi-star-half"></span>
+                                </div>
+                                <span class="text-muted small">96% of buyers recommend Flipkart App</span>
+                            </div>
+                        </div>
+
+                        <div class="mb-2">
+                            <div class="d-flex justify-content-between small fw-bold mb-1"><span>5 Stars</span><span>82%</span></div>
+                            <div class="progress" style="height: 8px;"><div class="progress-bar bg-success" style="width: 82%;"></div></div>
+                        </div>
+                        <div class="mb-2">
+                            <div class="d-flex justify-content-between small fw-bold mb-1"><span>4 Stars</span><span>12%</span></div>
+                            <div class="progress" style="height: 8px;"><div class="progress-bar bg-primary" style="width: 12%;"></div></div>
+                        </div>
+                        <div class="mb-2">
+                            <div class="d-flex justify-content-between small fw-bold mb-1"><span>3 Stars</span><span>4%</span></div>
+                            <div class="progress" style="height: 8px;"><div class="progress-bar bg-warning" style="width: 4%;"></div></div>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-between small fw-bold mb-1"><span>1 - 2 Stars</span><span>2%</span></div>
+                            <div class="progress" style="height: 8px;"><div class="progress-bar bg-danger" style="width: 2%;"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card bg-white p-4 shadow-sm mb-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <strong class="text-dark"><span class="bi bi-person-circle text-primary me-2"></span>Rohan Verma</strong>
+                            <span class="text-warning small"><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span></span>
+                        </div>
+                        <p class="small text-muted mb-1">"Ordered the Mens shoes during the 75% sale—super comfortable sole, arrived in 2 days, and great packaging!"</p>
+                        <small class="text-success fw-bold"><span class="bi bi-patch-check-fill me-1"></span>Verified Buyer</small>
+                    </div>
+
+                    <div class="testimonial-card bg-white p-4 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <strong class="text-dark"><span class="bi bi-person-circle text-primary me-2"></span>Ankit Patel</strong>
+                            <span class="text-warning small"><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span class="bi bi-star-half"></span></span>
+                        </div>
+                        <p class="small text-muted mb-1">"Needed a size exchange from 8 to 9 and the pickup happened the very next morning. Awesome service!"</p>
+                        <small class="text-success fw-bold"><span class="bi bi-patch-check-fill me-1"></span>Verified Buyer</small>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Feedback Form -->
+                <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-delay="150">
+                    <div class="card border-0 shadow-lg rounded-card p-4 p-md-5 bg-white">
+                        <div class="mb-4">
+                            <span class="badge bg-primary rounded-pill px-3 py-2 mb-2">FEEDBACK FORM</span>
+                            <h3 class="fw-bold mb-1">Share Your Shopping Experience</h3>
+                            <p class="text-muted small mb-0">Fill out the details below—every review helps us improve.</p>
+                        </div>
+
+                        <div id="feedbackSuccess" class="alert alert-success d-none" role="alert">
+                            <span class="bi bi-check-circle-fill me-2"></span>Thank you for your feedback! Your rating has been submitted.
+                        </div>
+
+                        <form id="feedbackForm" onsubmit="document.getElementById('feedbackSuccess').classList.remove('d-none'); this.reset(); return false;">
+                            <div class="row g-3">
+                                <div class="col-12 col-sm-6">
+                                    <label for="fbName" class="form-label fw-bold small">Full Name</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-light"><span class="bi bi-person text-primary"></span></span>
+                                        <input type="text" id="fbName" class="form-control" placeholder="Your full name" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6">
+                                    <label for="fbEmail" class="form-label fw-bold small">Email Address</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-light"><span class="bi bi-envelope text-primary"></span></span>
+                                        <input type="email" id="fbEmail" class="form-control" placeholder="name@example.com" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6">
+                                    <label for="fbOrder" class="form-label fw-bold small">Order ID (Optional)</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-light"><span class="bi bi-receipt text-primary"></span></span>
+                                        <input type="text" id="fbOrder" class="form-control" placeholder="e.g. FK-98421">
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6">
+                                    <label for="fbTopic" class="form-label fw-bold small">Feedback Category</label>
+                                    <select id="fbTopic" class="form-select" required>
+                                        <option value="" selected disabled>Choose category...</option>
+                                        <option>Mens Shoes Quality</option>
+                                        <option>Delivery &amp; Packaging</option>
+                                        <option>Returns &amp; Customer Support</option>
+                                        <option>Website &amp; Checkout Experience</option>
+                                    </select>
+                                </div>
+
+                                <!-- Star rating control -->
+                                <div class="col-12">
+                                    <label class="form-label fw-bold small d-block mb-1">Rate Your Overall Experience</label>
+                                    <div class="star-rating-group">
+                                        <input type="radio" id="star5" name="rating" value="5" checked>
+                                        <label for="star5" title="5 stars"><span class="bi bi-star-fill"></span></label>
+                                        <input type="radio" id="star4" name="rating" value="4">
+                                        <label for="star4" title="4 stars"><span class="bi bi-star-fill"></span></label>
+                                        <input type="radio" id="star3" name="rating" value="3">
+                                        <label for="star3" title="3 stars"><span class="bi bi-star-fill"></span></label>
+                                        <input type="radio" id="star2" name="rating" value="2">
+                                        <label for="star2" title="2 stars"><span class="bi bi-star-fill"></span></label>
+                                        <input type="radio" id="star1" name="rating" value="1">
+                                        <label for="star1" title="1 star"><span class="bi bi-star-fill"></span></label>
+                                    </div>
+                                </div>
+
+                                <!-- Quick highlights -->
+                                <div class="col-12">
+                                    <label class="form-label fw-bold small d-block">What did you love most?</label>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="tagDelivery" checked>
+                                            <label class="form-check-label small" for="tagDelivery">Fast Delivery</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="tagQuality">
+                                            <label class="form-check-label small" for="tagQuality">Shoe Comfort &amp; Fit</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="tagDiscount">
+                                            <label class="form-check-label small" for="tagDiscount">75% Discount Value</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="tagSupport">
+                                            <label class="form-check-label small" for="tagSupport">Helpful Support</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="fbMessage" class="form-label fw-bold small">Your Detailed Review</label>
+                                    <textarea id="fbMessage" class="form-control" rows="4" placeholder="Write your feedback or suggestions here..." required></textarea>
+                                </div>
+
+                                <div class="col-12 pt-2">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill fw-bold shop-btn">
+                                        Submit Feedback <span class="bi bi-send-check-fill ms-1"></span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="footer" class="footer-section bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4 pb-4 footer-divider">
+                <!-- Brand & About Info -->
+                <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <a href="index.html"
+                        class="d-inline-block text-decoration-none bg-white rounded-pill px-3 py-1 fs-4 fw-bold text-primary shadow-sm mb-3">
+                        <span class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p
+                    </a>
+                    <p class="small text-white-50 lh-lg mb-3">
+                        Your one-stop e-commerce destination for trendy men's footwear, stylish sneakers, and lifestyle
+                        deals with
+                        up to 75% off, express delivery, and 100% genuine products.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-btn" aria-label="Facebook"><span
+                                class="bi bi-facebook"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="Instagram"><span
+                                class="bi bi-instagram"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="Twitter"><span
+                                class="bi bi-twitter-x"></span></a>
+                        <a href="#" class="footer-social-btn" aria-label="YouTube"><span
+                                class="bi bi-youtube"></span></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+                    <h6 class="footer-heading text-uppercase">Quick Links</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="index.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Home</a></li>
+                        <li><a href="about.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>About Us</a>
+                        </li>
+                        <li><a href="services.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Services</a>
+                        </li>
+                        <li><a href="index.html#products" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Mens
+                                Shoes</a></li>
+                        <li><a href="feedback.html" class="footer-link"><span
+                                    class="bi bi-chevron-right small me-1"></span>Feedback</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Customer Care & Policy -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="300">
+                    <h6 class="footer-heading text-uppercase">Customer Care</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Track
+                                Order</a></li>
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>7-Day
+                                Returns</a>
+                        </li>
+                        <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Shipping
+                                Info</a>
+                        </li>
+                        <li><a href="register.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Create
+                                Account</a></li>
+                        <li><a href="login.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Sign
+                                In</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Registered Office & Contact Info -->
+                <div class="col-12 col-md-6 col-lg-2" data-aos="fade-up" data-aos-delay="350">
+                    <h6 class="footer-heading text-uppercase">Contact Info</h6>
+                    <ul class="list-unstyled small text-white-50 mb-0">
+                        <li class="mb-2 d-flex align-items-start gap-2">
+                            <span class="bi bi-geo-alt-fill text-warning mt-1"></span>
+                            <span>Flipkart App Towers, Outer Ring Road, Bengaluru 560103, India</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center gap-2">
+                            <span class="bi bi-telephone-fill text-warning"></span>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center gap-2">
+                            <span class="bi bi-envelope-fill text-warning"></span>
+                            <span>support@flipkartapp.com</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <span class="bi bi-clock-fill text-warning"></span>
+                            <span>Mon - Sat: 9 AM - 8 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Payments -->
+                <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <h6 class="footer-heading text-uppercase">Newsletter</h6>
+                    <p class="small text-white-50 mb-2">Subscribe for exclusive 75% sale alerts &amp; new footwear
+                        arrivals.</p>
+                    <form class="mb-3" onsubmit="return false;">
+                        <div class="input-group input-group-sm">
+                            <input type="email" class="form-control border-0" placeholder="Enter your email"
+                                aria-label="Email address">
+                            <button class="btn btn-warning fw-bold text-dark" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                    <div class="small fw-bold mb-2 text-warning"><span class="bi bi-shield-check me-1"></span>100%
+                        Secure Payments
+                    </div>
+                    <div class="d-flex flex-wrap gap-1">
+                        <span class="payment-badge"><span class="bi bi-credit-card me-1"></span>VISA / Card</span>
+                        <span class="payment-badge"><span class="bi bi-phone me-1"></span>UPI</span>
+                        <span class="payment-badge"><span class="bi bi-cash-coin me-1"></span>COD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom copyright bar -->
+            <div class="row align-items-center pt-3 g-2">
+                <div class="col-12 col-md-7 text-center text-md-start small text-white-50">
+                    &copy; 2026 <strong class="text-white">Flipkart App</strong>. All Rights Reserved. | Crafted
+                    Responsively with
+                    Bootstrap 5.1.3 &amp; AOS.
+                </div>
+                <div class="col-12 col-md-5 text-center text-md-end">
+                    <a href="#top" class="btn btn-sm btn-light rounded-pill text-primary fw-bold px-3 shadow-sm">
+                        <span class="bi bi-arrow-up-circle-fill me-1"></span>Back to Top
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS animation JS CDN & initialization -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 60
+        });
+    </script>
+
+</body>
+
+</html>

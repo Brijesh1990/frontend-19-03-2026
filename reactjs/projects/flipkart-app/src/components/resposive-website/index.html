@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipkart App - Online Shopping Store</title>
+  <!-- bootstrap stylesheet CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <!-- AOS animation stylesheet CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- js bootstrap CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+    integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+    integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- header section -->
+  <header id="top" class="site-header">
+    <!-- top announcement & support strip -->
+    <div class="top-utility-bar text-white py-2">
+      <div class="container">
+        <div class="row align-items-center g-2">
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <a href="tel:+919876543210" class="me-3"><span class="bi bi-telephone-fill text-warning me-1"></span> +91
+              98765 43210</a>
+            <a href="mailto:support@flipkartapp.com" class="d-inline-block"><span
+                class="bi bi-envelope-fill text-warning me-1"></span> support@flipkartapp.com</a>
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <span class="badge bg-warning text-dark fw-bold me-2">75% OFF SALE</span>
+            <span class="text-white-50"><span class="bi bi-truck text-info me-1"></span> Free Delivery on Orders Above
+              Rs. 999</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- main responsive header with brand, search bar & quick actions -->
+    <div class="main-header py-3 border-bottom shadow-sm" data-aos="fade-down" data-aos-duration="700">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <!-- header brand & tagline -->
+          <div class="col-12 col-lg-3 text-center text-lg-start">
+            <a href="#top" class="text-decoration-none d-inline-flex align-items-center gap-2">
+              <span class="header-brand-icon text-warning shadow-sm">
+                <span class="bi bi-bag-heart-fill"></span>
+              </span>
+              <span class="text-start">
+                <span class="d-block fs-4 fw-bold text-primary lh-1"><span class="text-danger">Fl</span>ipkart <span
+                    class="text-danger">Ap</span>p</span>
+                <small class="text-muted fw-bold">Explore <span class="text-warning">Plus</span> <span
+                    class="bi bi-stars text-warning"></span></small>
+              </span>
+            </a>
+          </div>
+
+          <!-- responsive search bar -->
+          <div class="col-12 col-md-8 col-lg-6">
+            <form class="header-search-form" role="search" onsubmit="return false;">
+              <div class="input-group header-search-group">
+                <input type="search" class="form-control border-0 ps-4 py-2"
+                  placeholder="Search for Mens shoes, sneakers, brands and more..." aria-label="Search products">
+                <button class="btn btn-primary px-3 px-sm-4 fw-bold" type="submit">
+                  <span class="bi bi-search me-sm-1"></span><span class="d-none d-sm-inline">Search</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- header quick action buttons -->
+          <div class="col-12 col-md-4 col-lg-3">
+            <div class="d-flex justify-content-center justify-content-md-end align-items-center gap-3">
+              <a href="#products"
+                class="btn btn-outline-primary btn-sm rounded-pill px-3 py-2 fw-bold position-relative header-action-btn">
+                <span class="bi bi-heart-fill text-danger me-1"></span>Wishlist
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+              </a>
+              <a href="#products"
+                class="btn btn-warning btn-sm rounded-pill px-3 py-2 fw-bold text-dark position-relative header-action-btn">
+                <span class="bi bi-cart-fill me-1"></span>Cart
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark text-white">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- navigation with dropdown -->
+  <nav class="nav navbar navbar-expand-lg navbar-dark bg-primary top-0 sticky-top shadow-sm custom-navbar">
+    <div class="container">
+      <!-- logo -->
+      <a href="index.html" class="navbar-brand navbar-brand-pill fs-3 fw-bold text-primary shadow-sm"><span
+          class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p</a>
+      <!-- responsive hamburger toggler -->
+      <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- create a navbar links -->
+      <div class="collapse navbar-collapse mt-2 mt-lg-0" id="mainNavbar">
+        <ul class="navbar-links navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+          <li class="nav-item"><a href="#top" class="nav-link active"><span class="bi bi-house me-1"></span> Home</a>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">about</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">services</a></li>
+          <li class="nav-item"><a href="feedback.html" class="nav-link">feedback</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+              aria-expanded="false">Account <span class="bi bi-person"></span></a>
+            <ul class="dropdown-menu dropdown-menu-end bg-primary shadow-lg">
+              <li><a class="dropdown-item" href="register.html">SingUp ! <span class="bi bi-person ms-1"></span></a>
+              </li>
+              <li><a class="dropdown-item" href="login.html">Sign In! <span class="bi bi-person ms-1"></span></a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- slider section or banner section-->
+  <section class="banner-section pt-4 pb-2" data-aos="fade-up" data-aos-duration="800">
+    <div id="carouselExampleCaptions" class="carousel slide container px-0 banner-carousel" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/1.jpg" class="d-block w-100 banner-img" alt="Flipkart Mega Shopping Analytics and Offers">
+          <div class="carousel-caption d-none d-md-block">
+            <div class="carousel-caption-box">
+              <h5 class="fw-bold text-warning mb-1">Mega Flash Sale — Up to 75% Off</h5>
+              <p class="mb-0 small">Discover top trending deals and unbeatable seasonal discounts on Flipkart App.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/2.webp" class="d-block w-100 banner-img" alt="Flipkart App Official Store Banner">
+          <div class="carousel-caption d-none d-md-block">
+            <div class="carousel-caption-box">
+              <h5 class="fw-bold text-warning mb-1">Flipkart Plus Shopping Experience</h5>
+              <p class="mb-0 small">Shop authentic footwear, fashion, and lifestyle essentials with express shipping.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/3.webp" class="d-block w-100 banner-img"
+            alt="Flipkart Lifestyle Electronics and Fashion Collection">
+          <div class="carousel-caption d-none d-md-block">
+            <div class="carousel-caption-box">
+              <h5 class="fw-bold text-warning mb-1">All-in-One Lifestyle Collection</h5>
+              <p class="mb-0 small">Curated styles, durable quality, and easy 7-day returns across every category.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- content section -->
+  <section id="products" class="content-section container mt-5">
+    <div class="text-center mb-4" data-aos="fade-up" data-aos-duration="700">
+      <span class="badge bg-danger rounded-pill px-3 py-2 mb-2 shadow-sm"><span
+          class="bi bi-lightning-charge-fill text-warning me-1"></span> LIMITED TIME MEGA OFFER</span>
+      <h1 class="text-center fw-bold section-title">Hurry up! 75% discount on selected Items</h1>
+      <hr class="w-50 border border-1 border-dark mx-auto section-divider">
+    </div>
+
+    <!-- products section 1 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-tags-fill text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- products section 2 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-fire text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- products section 3 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-award-fill text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- products section 4 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-stars text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in-up" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in-up" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in-up" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in-up" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- products section 5 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-gem text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- products section 6 -->
+    <div class="card mt-5 border border-0 shadow-sm category-card" data-aos="fade-up" data-aos-duration="700">
+      <div
+        class="card-header bg-primary fs-5 text-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-4 category-header">
+        <span class="fw-bold"><span class="bi bi-bag-check-fill text-warning me-2"></span>Mens shoes Items</span>
+        <button type="button"
+          class="btn btn-white btn-sm bg-white text-primary fw-bold rounded-pill px-3 shadow-sm view-more-btn">click for
+          more <span class="bi bi-arrow-right ms-1"></span></button>
+      </div>
+      <div class="card-body border border-0 p-3 p-md-4 bg-white">
+        <div class="row g-3 g-md-4">
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/r/u/f/6-es-21-blue-40-duckins-blue-original-imahqmkkufzjgycn.jpeg?q=70"
+                  class="product-img" alt="Mens shoes blue">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.5)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/8/h/6/12-sp7291-12-kraasa-blackgrey-original-imahqr2uxx6edyt8.jpeg?q=70"
+                  class="product-img" alt="Mens shoes black grey">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-half"></span> <span
+                    class="text-muted">(4.6)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/0/l/n/6-dk-jumbo-2-white-40-duckins-white-original-imahnbkv9murjevz.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star"></span> <span
+                    class="text-muted">(4.3)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+            <div
+              class="product-card h-100 p-3 shadow-sm bg-white d-flex flex-column justify-content-between position-relative">
+              <span class="badge bg-success position-absolute top-0 start-0 m-2 rounded-pill px-2 py-1">75% OFF</span>
+              <button type="button"
+                class="btn btn-sm btn-light rounded-circle position-absolute top-0 end-0 m-2 wishlist-btn shadow-sm"
+                aria-label="Wishlist"><span class="bi bi-heart text-danger"></span></button>
+              <div class="product-img-wrap">
+                <img
+                  src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/a/o/t/6-jummar-6-haddock-white-black-original-imahgub3fw3gyvc3.jpeg?q=70"
+                  class="product-img" alt="Mens shoes white black">
+              </div>
+              <div class="pt-3">
+                <div class="text-warning small text-center mb-1"><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span><span
+                    class="bi bi-star-fill"></span><span class="bi bi-star-fill"></span> <span
+                    class="text-muted">(4.8)</span></div>
+                <p class="fs-4 fw-bold text-center mb-1">Mens shoes</p>
+                <p class="fs-5 text-center mb-3"><span class="text-primary fw-bold">Rs. 4500-/</span> <small
+                    class="text-muted text-decoration-line-through fs-6">Rs. 18000-/</small></p>
+                <p class="text-center mb-0"><button type="button"
+                    class="btn btn-md btn-primary w-100 rounded-pill fw-bold shop-btn">Show Now <span
+                      class="bi bi-cart ms-1"></span></button></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer id="footer" class="footer-section bg-primary text-white pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 footer-divider">
+        <!-- Brand & About Info -->
+        <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <a href="#top"
+            class="d-inline-block text-decoration-none bg-white rounded-pill px-3 py-1 fs-4 fw-bold text-primary shadow-sm mb-3">
+            <span class="text-danger">Fl</span>ipkart <span class="text-danger">Ap</span>p
+          </a>
+          <p class="small text-white-50 lh-lg mb-3">
+            Your one-stop e-commerce destination for trendy men's footwear, stylish sneakers, and lifestyle deals with
+            up to 75% off, express delivery, and 100% genuine products.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="footer-social-btn" aria-label="Facebook"><span class="bi bi-facebook"></span></a>
+            <a href="#" class="footer-social-btn" aria-label="Instagram"><span class="bi bi-instagram"></span></a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter"><span class="bi bi-twitter-x"></span></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><span class="bi bi-youtube"></span></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+          <h6 class="footer-heading text-uppercase">Quick Links</h6>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Home</a></li>
+            <li><a href="about.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>About Us</a>
+            </li>
+            <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Services</a>
+            </li>
+            <li><a href="#products" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Mens
+                Shoes</a></li>
+            <li><a href="feedback.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Feedback</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Customer Care & Policy -->
+        <div class="col-6 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="300">
+          <h6 class="footer-heading text-uppercase">Customer Care</h6>
+          <ul class="list-unstyled mb-0">
+            <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Track Order</a></li>
+            <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>7-Day Returns</a>
+            </li>
+            <li><a href="services.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Shipping Info</a>
+            </li>
+            <li><a href="register.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Create Account</a></li>
+            <li><a href="login.html" class="footer-link"><span class="bi bi-chevron-right small me-1"></span>Sign In</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Registered Office & Contact Info -->
+        <div class="col-12 col-md-6 col-lg-2" data-aos="fade-up" data-aos-delay="350">
+          <h6 class="footer-heading text-uppercase">Contact Info</h6>
+          <ul class="list-unstyled small text-white-50 mb-0">
+            <li class="mb-2 d-flex align-items-start gap-2">
+              <span class="bi bi-geo-alt-fill text-warning mt-1"></span>
+              <span>Flipkart App Towers, Outer Ring Road, Bengaluru 560103, India</span>
+            </li>
+            <li class="mb-2 d-flex align-items-center gap-2">
+              <span class="bi bi-telephone-fill text-warning"></span>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="mb-2 d-flex align-items-center gap-2">
+              <span class="bi bi-envelope-fill text-warning"></span>
+              <span>support@flipkartapp.com</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <span class="bi bi-clock-fill text-warning"></span>
+              <span>Mon - Sat: 9 AM - 8 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Payments -->
+        <div class="col-12 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <h6 class="footer-heading text-uppercase">Newsletter</h6>
+          <p class="small text-white-50 mb-2">Subscribe for exclusive 75% sale alerts &amp; new footwear arrivals.</p>
+          <form class="mb-3" onsubmit="return false;">
+            <div class="input-group input-group-sm">
+              <input type="email" class="form-control border-0" placeholder="Enter your email"
+                aria-label="Email address">
+              <button class="btn btn-warning fw-bold text-dark" type="submit">Subscribe</button>
+            </div>
+          </form>
+          <div class="small fw-bold mb-2 text-warning"><span class="bi bi-shield-check me-1"></span>100% Secure Payments
+          </div>
+          <div class="d-flex flex-wrap gap-1">
+            <span class="payment-badge"><span class="bi bi-credit-card me-1"></span>VISA / Card</span>
+            <span class="payment-badge"><span class="bi bi-phone me-1"></span>UPI</span>
+            <span class="payment-badge"><span class="bi bi-cash-coin me-1"></span>COD</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom copyright bar -->
+      <div class="row align-items-center pt-3 g-2">
+        <div class="col-12 col-md-7 text-center text-md-start small text-white-50">
+          &copy; 2026 <strong class="text-white">Flipkart App</strong>. All Rights Reserved. | Crafted Responsively with
+          Bootstrap 5.1.3 &amp; AOS.
+        </div>
+        <div class="col-12 col-md-5 text-center text-md-end">
+          <a href="#top" class="btn btn-sm btn-light rounded-pill text-primary fw-bold px-3 shadow-sm">
+            <span class="bi bi-arrow-up-circle-fill me-1"></span>Back to Top
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS animation JS CDN & initialization -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true,
+      offset: 60
+    });
+  </script>
+
+</body>
+
+</html>
